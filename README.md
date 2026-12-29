@@ -4,6 +4,13 @@ A Python desktop app for macOS that finds large files you haven't opened in a lo
 
 It moves the files you pick to the Trash. It never deletes anything permanently, so you can still restore a file with **Put Back** until you empty the Trash.
 
+## Screenshots
+Scan results on a real Mac:
+
+![Mac Space Cleaner window after a scan](screenshots/results-window.png)
+
+![Full-screen view of the scan results](screenshots/scan-results.png)
+
 ## Features
 - Scans Downloads, Desktop, and Documents by default. You can add or remove folders.
 - Finds files not opened in the last 30, 90, 180, or 365 days, above a minimum size (1–500 MB).
